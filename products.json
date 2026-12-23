@@ -475,6 +475,16 @@
     "menu": "Колготки",
     "density": "20 DEN",
     "size": "6-XXL",
+    "color": "Fumo",
+    "price": 234.9,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE",
+    "name": "BELLA 20 XXL",
+    "menu": "Колготки",
+    "density": "20 DEN",
+    "size": "6-XXL",
     "color": "Miele",
     "price": 234.9,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -4761,16 +4771,6 @@
   },
   {
     "brand": "INNAMORE",
-    "name": "FEEL 160",
-    "menu": "Колготки",
-    "density": "160 DEN",
-    "size": "5-XL",
-    "color": "Moka",
-    "price": 809.9,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "INNAMORE",
     "name": "THERMO FLEECE 300",
     "menu": "Колготки",
     "density": "300 DEN",
@@ -5057,6 +5057,16 @@
     "size": "2-S",
     "color": "Nero",
     "price": 464.9,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE",
+    "name": "COTTON 150 leggings",
+    "menu": "Леггинсы",
+    "density": "150 DEN",
+    "size": "3-M",
+    "color": "Nero",
+    "price": 639.9,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -5085,6 +5095,16 @@
     "menu": "Леггинсы",
     "density": "300 DEN",
     "size": "2-S",
+    "color": "Nero",
+    "price": 769.9,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE",
+    "name": "THERMO FLEECE 300 leggings",
+    "menu": "Леггинсы",
+    "density": "300 DEN",
+    "size": "5-XL",
     "color": "Nero",
     "price": 769.9,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -6794,6 +6814,16 @@
     "name": "ACTIVE BODY 20",
     "menu": "Колготки",
     "density": "20 DEN",
+    "size": "5-XL",
+    "color": "Nero",
+    "price": 264.9,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INCANTO",
+    "name": "ACTIVE BODY 20",
+    "menu": "Колготки",
+    "density": "20 DEN",
     "size": "2-S",
     "color": "Daino",
     "price": 264.9,
@@ -6815,6 +6845,16 @@
     "menu": "Колготки",
     "density": "20 DEN",
     "size": "4-L",
+    "color": "Daino",
+    "price": 264.9,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INCANTO",
+    "name": "ACTIVE BODY 20",
+    "menu": "Колготки",
+    "density": "20 DEN",
+    "size": "5-XL",
     "color": "Daino",
     "price": 264.9,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -8187,26 +8227,6 @@
     "size": "5-XL",
     "color": "Daino",
     "price": 399.9,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "INCANTO",
-    "name": "VELVET SLIM 100",
-    "menu": "Колготки",
-    "density": "100 DEN",
-    "size": "3-M",
-    "color": "Nero",
-    "price": 549.9,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "INCANTO",
-    "name": "VELVET SLIM 100",
-    "menu": "Колготки",
-    "density": "100 DEN",
-    "size": "4-L",
-    "color": "Nero",
-    "price": 549.9,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -8435,6 +8455,16 @@
     "menu": "Колготки",
     "density": "100 DEN",
     "size": "3-M",
+    "color": "Grafite",
+    "price": 404.9,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INCANTO",
+    "name": "MICRO VELVET 100",
+    "menu": "Колготки",
+    "density": "100 DEN",
+    "size": "2-S",
     "color": "Grafite",
     "price": 404.9,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -13204,6 +13234,16 @@
     "name": "MULTIFIBRA 70",
     "menu": "Колготки",
     "density": "70 DEN",
+    "size": "4-L",
+    "color": "Bianco",
+    "price": 371,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI",
+    "name": "MULTIFIBRA 70",
+    "menu": "Колготки",
+    "density": "70 DEN",
     "size": "2-S",
     "color": "Caramello",
     "price": 371,
@@ -13296,16 +13336,6 @@
     "density": "70 DEN",
     "size": "6-XXL",
     "color": "Nero",
-    "price": 399,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI",
-    "name": "MULTIFIBRA 70 MAXI",
-    "menu": "Колготки",
-    "density": "70 DEN",
-    "size": "6-XXL",
-    "color": "Moka",
     "price": 399,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -14031,16 +14061,6 @@
   },
   {
     "brand": "MINIMI",
-    "name": "COTONE 70 MAXI",
-    "menu": "Колготки",
-    "density": "70 DEN",
-    "size": "6-XXL",
-    "color": "Moka",
-    "price": 566,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI",
     "name": "COTONE 160",
     "menu": "Колготки",
     "density": "160 DEN",
@@ -14174,16 +14194,6 @@
     "name": "COTONE 160 MAXI",
     "menu": "Колготки",
     "density": "160 DEN",
-    "size": "6-XXL",
-    "color": "Nero",
-    "price": 600,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI",
-    "name": "COTONE 160 MAXI",
-    "menu": "Колготки",
-    "density": "160 DEN",
     "size": "5-XL",
     "color": "Carbone",
     "price": 600,
@@ -14196,16 +14206,6 @@
     "density": "160 DEN",
     "size": "5-XL",
     "color": "Moka",
-    "price": 600,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI",
-    "name": "COTONE 160 MAXI",
-    "menu": "Колготки",
-    "density": "160 DEN",
-    "size": "6-XXL",
-    "color": "Carbone",
     "price": 600,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -14314,16 +14314,6 @@
     "name": "PIUMA 260",
     "menu": "Колготки",
     "density": "260 DEN",
-    "size": "4-L",
-    "color": "Blu Scuro",
-    "price": 492,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI",
-    "name": "PIUMA 260",
-    "menu": "Колготки",
-    "density": "260 DEN",
     "size": "2-S",
     "color": "Grigio Scuro",
     "price": 492,
@@ -14534,6 +14524,16 @@
     "name": "LA SFERA 20",
     "menu": "Колготки",
     "density": "20 DEN",
+    "size": "2-S",
+    "color": "Nero",
+    "price": 273,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI",
+    "name": "LA SFERA 20",
+    "menu": "Колготки",
+    "density": "20 DEN",
     "size": "3-M",
     "color": "Nero",
     "price": 273,
@@ -14605,6 +14605,16 @@
     "menu": "Колготки",
     "density": "100 DEN",
     "size": "4-L",
+    "color": "Avorio",
+    "price": 466,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI",
+    "name": "NAPOLETANO 100",
+    "menu": "Колготки",
+    "density": "100 DEN",
+    "size": "2-S",
     "color": "Avorio",
     "price": 466,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -15087,6 +15097,26 @@
     "size": "M/L",
     "color": "Daino/rosso",
     "price": 246,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI",
+    "name": "ESTIVO 8 autoreggente",
+    "menu": "Чулки",
+    "density": "8 DEN",
+    "size": "S/M",
+    "color": "Nero",
+    "price": 466,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI",
+    "name": "ESTIVO 8 autoreggente",
+    "menu": "Чулки",
+    "density": "8 DEN",
+    "size": "M/L",
+    "color": "Daino",
+    "price": 466,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -15715,7 +15745,7 @@
     "menu": "Чулки",
     "density": "-",
     "size": "39-41",
-    "color": "Nero",
+    "color": "Grigio Melange",
     "price": 500,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -15724,7 +15754,7 @@
     "name": "PARIGINA JACQUARD var. 1",
     "menu": "Чулки",
     "density": "-",
-    "size": "39-41",
+    "size": "35-38",
     "color": "Grigio Melange",
     "price": 500,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -15737,6 +15767,16 @@
     "size": "35-38",
     "color": "Nero",
     "price": 500,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI",
+    "name": "SCALDAMUSCOLO var. 5",
+    "menu": "Чулки",
+    "density": "-",
+    "size": "UNICA",
+    "color": "Nero",
+    "price": 328,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -16551,16 +16591,6 @@
   },
   {
     "brand": "GIULIA",
-    "name": "RELAX 50",
-    "menu": "Колготки",
-    "density": "50 DEN",
-    "size": "2-S",
-    "color": "Visone",
-    "price": 150,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "GIULIA",
     "name": "BIKINI 40",
     "menu": "Колготки",
     "density": "40 DEN",
@@ -17294,16 +17324,6 @@
     "name": "SOLO 20",
     "menu": "Колготки",
     "density": "20 DEN",
-    "size": "5-XL",
-    "color": "Beige",
-    "price": 158.48,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "CONTE",
-    "name": "SOLO 20",
-    "menu": "Колготки",
-    "density": "20 DEN",
     "size": "4-L",
     "color": "Natural",
     "price": 158.48,
@@ -18145,6 +18165,16 @@
     "menu": "Колготки",
     "density": "15 DEN",
     "size": "2-S",
+    "color": "Mocca",
+    "price": 199.34,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "NUANCE 15",
+    "menu": "Колготки",
+    "density": "15 DEN",
+    "size": "3-M",
     "color": "Mocca",
     "price": 199.34,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -19804,7 +19834,7 @@
     "name": "SUMMER 8",
     "menu": "Колготки",
     "density": "8 DEN",
-    "size": "3-M",
+    "size": "2-S",
     "color": "Nero",
     "price": 281.67,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -20144,6 +20174,16 @@
     "name": "PRESTIGE 12",
     "menu": "Колготки",
     "density": "12 DEN",
+    "size": "2-S",
+    "color": "Mocca",
+    "price": 246.33,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "PRESTIGE 12",
+    "menu": "Колготки",
+    "density": "12 DEN",
     "size": "3-M",
     "color": "Mocca",
     "price": 246.33,
@@ -21055,6 +21095,16 @@
     "menu": "Колготки",
     "density": "70 DEN",
     "size": "5-XL",
+    "color": "Mocca",
+    "price": 437.83,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "PRESTIGE 70 XL",
+    "menu": "Колготки",
+    "density": "70 DEN",
+    "size": "5-XL",
     "color": "Bronz",
     "price": 437.83,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -21394,6 +21444,16 @@
     "name": "TOP SOFT 40",
     "menu": "Колготки",
     "density": "40 DEN",
+    "size": "4-L",
+    "color": "Mocca",
+    "price": 273.22,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "TOP SOFT 40",
+    "menu": "Колготки",
+    "density": "40 DEN",
     "size": "2-S",
     "color": "Natural",
     "price": 273.22,
@@ -21551,6 +21611,16 @@
   },
   {
     "brand": "CONTE",
+    "name": "BALANCE 15",
+    "menu": "Колготки",
+    "density": "15 DEN",
+    "size": "3-M",
+    "color": "Nero",
+    "price": 306.48,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
     "name": "SLIMFIT 20",
     "menu": "Колготки",
     "density": "20 DEN",
@@ -22796,6 +22866,16 @@
     "density": "40 DEN",
     "size": "4-L",
     "color": "Grafit",
+    "price": 474.12,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "X-PRESS 40",
+    "menu": "Колготки",
+    "density": "40 DEN",
+    "size": "2-S",
+    "color": "Mocca",
     "price": 474.12,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -24304,6 +24384,16 @@
     "name": "VELOUR 100 XL",
     "menu": "Колготки",
     "density": "100 DEN",
+    "size": "6-XXL",
+    "color": "Nero",
+    "price": 473.86,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "VELOUR 100 XL",
+    "menu": "Колготки",
+    "density": "100 DEN",
     "size": "5-XL",
     "color": "Antracite",
     "price": 473.86,
@@ -24611,6 +24701,16 @@
   },
   {
     "brand": "CONTE",
+    "name": "COTTON 400 XL",
+    "menu": "Колготки",
+    "density": "400 DEN",
+    "size": "6-XXL",
+    "color": "Nero",
+    "price": 967.83,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
     "name": "COTTON 450",
     "menu": "Колготки",
     "density": "450 DEN",
@@ -24627,6 +24727,26 @@
     "size": "5-XL",
     "color": "Nero",
     "price": 1075.52,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "CASHMERE 250",
+    "menu": "Колготки",
+    "density": "250 DEN",
+    "size": "2-S",
+    "color": "Grafit",
+    "price": 670.72,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "CASHMERE 250",
+    "menu": "Колготки",
+    "density": "250 DEN",
+    "size": "3-M",
+    "color": "Grafit",
+    "price": 670.72,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -25261,6 +25381,16 @@
   },
   {
     "brand": "CONTE",
+    "name": "DESIRE 20",
+    "menu": "Колготки",
+    "density": "20 DEN",
+    "size": "5-XL",
+    "color": "Nero",
+    "price": 358.73,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
     "name": "DOLCE VITA 20",
     "menu": "Колготки",
     "density": "20 DEN",
@@ -25634,7 +25764,7 @@
     "name": "LINE 20",
     "menu": "Колготки",
     "density": "20 DEN",
-    "size": "2-S",
+    "size": "5-XL",
     "color": "Nero",
     "price": 365.38,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -25644,7 +25774,7 @@
     "name": "LINE 20",
     "menu": "Колготки",
     "density": "20 DEN",
-    "size": "3-M",
+    "size": "2-S",
     "color": "Nero",
     "price": 365.38,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -26264,16 +26394,6 @@
     "name": "LUXE DOTS 30",
     "menu": "Колготки",
     "density": "30 DEN",
-    "size": "2-S",
-    "color": "Nero",
-    "price": 570.46,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "CONTE",
-    "name": "LUXE DOTS 30",
-    "menu": "Колготки",
-    "density": "30 DEN",
     "size": "4-L",
     "color": "Nero",
     "price": 570.46,
@@ -26374,6 +26494,16 @@
     "name": "LUXURY 30",
     "menu": "Колготки",
     "density": "30 DEN",
+    "size": "2-S",
+    "color": "Nero",
+    "price": 511.85,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "LUXURY 30",
+    "menu": "Колготки",
+    "density": "30 DEN",
     "size": "4-L",
     "color": "Chocolate",
     "price": 511.85,
@@ -26396,36 +26526,6 @@
     "density": "30 DEN",
     "size": "2-S",
     "color": "Chocolate",
-    "price": 511.85,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "CONTE",
-    "name": "LUXURY 30",
-    "menu": "Колготки",
-    "density": "30 DEN",
-    "size": "2-S",
-    "color": "Grafit",
-    "price": 511.85,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "CONTE",
-    "name": "LUXURY 30",
-    "menu": "Колготки",
-    "density": "30 DEN",
-    "size": "3-M",
-    "color": "Grafit",
-    "price": 511.85,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "CONTE",
-    "name": "LUXURY 30",
-    "menu": "Колготки",
-    "density": "30 DEN",
-    "size": "4-L",
-    "color": "Grafit",
     "price": 511.85,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -26481,6 +26581,16 @@
   },
   {
     "brand": "CONTE",
+    "name": "PATRICIA 30",
+    "menu": "Колготки",
+    "density": "30 DEN",
+    "size": "4-L",
+    "color": "Nero",
+    "price": 396.2,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
     "name": "POIS TULLE 30",
     "menu": "Колготки",
     "density": "30 DEN",
@@ -26521,16 +26631,6 @@
   },
   {
     "brand": "CONTE",
-    "name": "ROSE 30",
-    "menu": "Колготки",
-    "density": "30 DEN",
-    "size": "3-M",
-    "color": "Nero",
-    "price": 403.62,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "CONTE",
     "name": "SENTIMENT 30",
     "menu": "Колготки",
     "density": "30 DEN",
@@ -26615,6 +26715,16 @@
     "menu": "Колготки",
     "density": "30 DEN",
     "size": "4-L",
+    "color": "Nero",
+    "price": 417.59,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "TRUE LOVE 30",
+    "menu": "Колготки",
+    "density": "30 DEN",
+    "size": "5-XL",
     "color": "Nero",
     "price": 417.59,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -26745,6 +26855,16 @@
     "menu": "Колготки",
     "density": "40 DEN",
     "size": "4-L",
+    "color": "Nero",
+    "price": 416.03,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "LINE SLIM 40",
+    "menu": "Колготки",
+    "density": "40 DEN",
+    "size": "5-XL",
     "color": "Nero",
     "price": 416.03,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -27574,8 +27694,28 @@
     "name": "AJOUR 300 cotton",
     "menu": "Колготки",
     "density": "300 DEN",
+    "size": "4-L",
+    "color": "Beige",
+    "price": 552.57,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "AJOUR 300 cotton",
+    "menu": "Колготки",
+    "density": "300 DEN",
     "size": "3-M",
     "color": "Beige",
+    "price": 552.57,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "AJOUR 300 cotton",
+    "menu": "Колготки",
+    "density": "300 DEN",
+    "size": "4-L",
+    "color": "Grey",
     "price": 552.57,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -27627,6 +27767,26 @@
     "size": "3-M",
     "color": "Nero",
     "price": 467.08,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "COTTON 300 leggings",
+    "menu": "Леггинсы",
+    "density": "300 DEN",
+    "size": "2-S",
+    "color": "Nero",
+    "price": 467.08,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "COTTON 300 XL leggings",
+    "menu": "Леггинсы",
+    "density": "300 DEN",
+    "size": "6-XXL",
+    "color": "Nero",
+    "price": 566.68,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -27671,16 +27831,6 @@
   },
   {
     "brand": "CONTE",
-    "name": "SOFTI LUX MATERNITY leggings (long 170)",
-    "menu": "Леггинсы",
-    "density": "плотные (непрозрачные)",
-    "size": "M (98)",
-    "color": "Nero",
-    "price": 1200,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "CONTE",
     "name": "URBAN leggings (regular 164)",
     "menu": "Леггинсы",
     "density": "плотные (непрозрачные)",
@@ -27695,16 +27845,6 @@
     "menu": "Леггинсы",
     "density": "плотные (непрозрачные)",
     "size": "S (94)",
-    "color": "Nero",
-    "price": 2200,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "CONTE",
-    "name": "URBAN leggings (regular 164)",
-    "menu": "Леггинсы",
-    "density": "плотные (непрозрачные)",
-    "size": "L (102)",
     "color": "Nero",
     "price": 2200,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -30014,6 +30154,16 @@
     "name": "for girls BALLET 60 leggings",
     "menu": "Леггинсы",
     "density": "60 DEN",
+    "size": "128-134",
+    "color": "Bianco",
+    "price": 257.76,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "for girls BALLET 60 leggings",
+    "menu": "Леггинсы",
+    "density": "60 DEN",
     "size": "140-146",
     "color": "Bianco",
     "price": 257.76,
@@ -31364,6 +31514,16 @@
     "name": "арт. 17С-183СП CLASSIC - 540",
     "menu": "Носки",
     "density": "всесезонные",
+    "size": "36-38",
+    "color": "Чёрный",
+    "price": 145.29,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "арт. 17С-183СП CLASSIC - 540",
+    "menu": "Носки",
+    "density": "всесезонные",
     "size": "39-41",
     "color": "Чёрный",
     "price": 145.29,
@@ -31955,6 +32115,16 @@
     "menu": "Носки",
     "density": "всесезонные",
     "size": "39-41",
+    "color": "Графит",
+    "price": 145.29,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "CONTE",
+    "name": "арт. 19С-101СП COMFORT - 000",
+    "menu": "Носки",
+    "density": "всесезонные",
+    "size": "36-38",
     "color": "Графит",
     "price": 145.29,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -34864,16 +35034,6 @@
     "name": "VELY 20",
     "menu": "Колготки",
     "density": "20 DEN",
-    "size": "4-L",
-    "color": "Melon",
-    "price": 166,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "GOLDEN LADY",
-    "name": "VELY 20",
-    "menu": "Колготки",
-    "density": "20 DEN",
     "size": "5-XL",
     "color": "Melon",
     "price": 166,
@@ -36414,6 +36574,16 @@
     "name": "LADY 15",
     "menu": "Колготки",
     "density": "15 DEN",
+    "size": "3-M",
+    "color": "Nero",
+    "price": 186,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "OMSA",
+    "name": "LADY 15",
+    "menu": "Колготки",
+    "density": "15 DEN",
     "size": "4-L",
     "color": "Daino",
     "price": 186,
@@ -36877,16 +37047,6 @@
     "size": "6-2XL",
     "color": "Caramello",
     "price": 186,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA",
-    "name": "LADY 40",
-    "menu": "Колготки",
-    "density": "40 DEN",
-    "size": "7-3XL",
-    "color": "Daino",
-    "price": 200,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -40086,6 +40246,16 @@
     "density": "40 DEN",
     "size": "5-XL",
     "color": "Caramello",
+    "price": 328,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "OMSA",
+    "name": "MATTE 40",
+    "menu": "Колготки",
+    "density": "40 DEN",
+    "size": "2-S",
+    "color": "Fumo",
     "price": 328,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -41615,16 +41785,6 @@
     "menu": "Колготки",
     "density": "160 DEN",
     "size": "2-S",
-    "color": "Avorio",
-    "price": 633,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA",
-    "name": "COTTON SOFT 160",
-    "menu": "Колготки",
-    "density": "160 DEN",
-    "size": "2-S",
     "color": "Nero",
     "price": 633,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -41634,6 +41794,16 @@
     "name": "COTTON SOFT 160",
     "menu": "Колготки",
     "density": "160 DEN",
+    "size": "3-M",
+    "color": "Beige Naturel",
+    "price": 633,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "OMSA",
+    "name": "COTTON SOFT 160",
+    "menu": "Колготки",
+    "density": "160 DEN",
     "size": "2-S",
     "color": "Beige Naturel",
     "price": 633,
@@ -41671,16 +41841,6 @@
   },
   {
     "brand": "OMSA",
-    "name": "GROENLAND 250 XL",
-    "menu": "Колготки",
-    "density": "250 DEN",
-    "size": "5-XL",
-    "color": "Beige Naturel",
-    "price": 546,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA",
     "name": "PERFETTA RETE",
     "menu": "Колготки",
     "density": "-",
@@ -42256,16 +42416,6 @@
     "density": "20 DEN",
     "size": "2-S",
     "color": "Bianco",
-    "price": 600,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA",
-    "name": "MALIZIA 20 autoreggente",
-    "menu": "Чулки",
-    "density": "20 DEN",
-    "size": "2-S",
-    "color": "Beige Naturel",
     "price": 600,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -43017,6 +43167,16 @@
     "size": "S/M",
     "color": "Daino",
     "price": 266,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "OMSA",
+    "name": "WOOL STYLE 200 gambaletto",
+    "menu": "Гольфы",
+    "density": "200 DEN",
+    "size": "39-41",
+    "color": "Avorio",
+    "price": 333,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -44036,6 +44196,16 @@
     "density": "всесезонные",
     "size": "35-38",
     "color": "Blu",
+    "price": 80,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "OMSA",
+    "name": "kids art. 21C02 calzini",
+    "menu": "Носки",
+    "density": "всесезонные",
+    "size": "31-34",
+    "color": "Rosso",
     "price": 80,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -46855,6 +47025,16 @@
     "menu": "Колготки",
     "density": "40 DEN",
     "size": "5-XL",
+    "color": "Moka",
+    "price": 355,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "SISI",
+    "name": "FASCINO 40",
+    "menu": "Колготки",
+    "density": "40 DEN",
+    "size": "5-XL",
     "color": "Miele",
     "price": 355,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -47296,6 +47476,16 @@
     "density": "50 DEN",
     "size": "5-XL",
     "color": "Daino",
+    "price": 433,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "SISI",
+    "name": "ACTIVITY 50",
+    "menu": "Колготки",
+    "density": "50 DEN",
+    "size": "4-L",
+    "color": "Moka",
     "price": 433,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -49074,6 +49264,16 @@
     "name": "TOP COMFORT 30",
     "menu": "Колготки",
     "density": "30 DEN",
+    "size": "4-L",
+    "color": "Cappuccio",
+    "price": 400,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "FILODORO",
+    "name": "TOP COMFORT 30",
+    "menu": "Колготки",
+    "density": "30 DEN",
     "size": "2-S",
     "color": "Playa",
     "price": 400,
@@ -49104,6 +49304,26 @@
     "name": "TOP COMFORT 30",
     "menu": "Колготки",
     "density": "30 DEN",
+    "size": "5-XL",
+    "color": "Cappuccio",
+    "price": 400,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "FILODORO",
+    "name": "TOP COMFORT 30",
+    "menu": "Колготки",
+    "density": "30 DEN",
+    "size": "2-S",
+    "color": "Cappuccio",
+    "price": 400,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "FILODORO",
+    "name": "TOP COMFORT 30",
+    "menu": "Колготки",
+    "density": "30 DEN",
     "size": "2-S",
     "color": "Mineral",
     "price": 400,
@@ -49116,6 +49336,16 @@
     "density": "30 DEN",
     "size": "3-M",
     "color": "Mineral",
+    "price": 400,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "FILODORO",
+    "name": "TOP COMFORT 30",
+    "menu": "Колготки",
+    "density": "30 DEN",
+    "size": "3-M",
+    "color": "Cappuccio",
     "price": 400,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -49304,6 +49534,16 @@
     "name": "NINFA 20",
     "menu": "Колготки",
     "density": "20 DEN",
+    "size": "4-L",
+    "color": "Abbronzante",
+    "price": 420,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "FILODORO",
+    "name": "NINFA 20",
+    "menu": "Колготки",
+    "density": "20 DEN",
     "size": "2-S",
     "color": "Abbronzante",
     "price": 420,
@@ -49404,26 +49644,6 @@
     "name": "NINFA 40",
     "menu": "Колготки",
     "density": "40 DEN",
-    "size": "3-M",
-    "color": "Playa",
-    "price": 453,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "FILODORO",
-    "name": "NINFA 40",
-    "menu": "Колготки",
-    "density": "40 DEN",
-    "size": "3-M",
-    "color": "Cognac",
-    "price": 453,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "FILODORO",
-    "name": "NINFA 40",
-    "menu": "Колготки",
-    "density": "40 DEN",
     "size": "4-L",
     "color": "Nero",
     "price": 453,
@@ -49546,16 +49766,6 @@
     "density": "8 DEN",
     "size": "UNICA",
     "color": "Playa",
-    "price": 353,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "FILODORO",
-    "name": "ABSOLUTE SUMMER 8 calzino, 2 paia",
-    "menu": "Носочки",
-    "density": "8 DEN",
-    "size": "UNICA",
-    "color": "Tea",
     "price": 353,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -49735,6 +49945,16 @@
     "menu": "Колготки",
     "density": "30 DEN",
     "size": "3-M",
+    "color": "Cognac",
+    "price": 666,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "PHILIPPE MATIGNON",
+    "name": "CRISTAL 30",
+    "menu": "Колготки",
+    "density": "30 DEN",
+    "size": "5-XL",
     "color": "Cognac",
     "price": 666,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -61554,16 +61774,6 @@
     "name": "art. 95842 SLIM MAGIC MATT CONTROL TOP 20",
     "menu": "Колготки",
     "density": "20 DEN",
-    "size": "L/XL",
-    "color": "1210 Black",
-    "price": 1100,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "VOGUE",
-    "name": "art. 95842 SLIM MAGIC MATT CONTROL TOP 20",
-    "menu": "Колготки",
-    "density": "20 DEN",
     "size": "M/L",
     "color": "9227 Suntan",
     "price": 1100,
@@ -64391,16 +64601,6 @@
   },
   {
     "brand": "OROBLU",
-    "name": "REPOS 70 opaque",
-    "menu": "Колготки",
-    "density": "70 DEN",
-    "size": "4-XL",
-    "color": "Black",
-    "price": 1214,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OROBLU",
     "name": "MATERNITY 40",
     "menu": "Колготки",
     "density": "40 DEN",
@@ -65066,16 +65266,6 @@
     "density": "50 DEN",
     "size": "MAXI",
     "color": "Blue 11",
-    "price": 1151,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OROBLU",
-    "name": "ALL COLORS 50",
-    "menu": "Колготки",
-    "density": "50 DEN",
-    "size": "L/XL",
-    "color": "Sugar Paper",
     "price": 1151,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -65946,16 +66136,6 @@
     "density": "-",
     "size": "1-S",
     "color": "Beige",
-    "price": 2124,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OROBLU",
-    "name": "NIVES fine wool",
-    "menu": "Колготки",
-    "density": "-",
-    "size": "1-S",
-    "color": "Brown 4",
     "price": 2124,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -67707,16 +67887,6 @@
     "size": "39-41",
     "color": "Nude",
     "price": 695,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OROBLU",
-    "name": "ALL COLORS COTTON knee-highs",
-    "menu": "Гольфы",
-    "density": "-",
-    "size": "ONE SIZE",
-    "color": "Black",
-    "price": 986,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -74941,6 +75111,16 @@
   },
   {
     "brand": "MINIMI",
+    "name": "art. 4102 FRESH",
+    "menu": "Носки",
+    "density": "всесезонные",
+    "size": "35-38",
+    "color": "Grigio Melange",
+    "price": 100,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI",
     "name": "art. 4103 FRESH",
     "menu": "Носки",
     "density": "всесезонные",
@@ -77154,6 +77334,16 @@
     "name": "art. 203 CLASSIC",
     "menu": "Носки",
     "density": "всесезонные",
+    "size": "45-47",
+    "color": "Blu",
+    "price": 133,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "OMSA",
+    "name": "art. 203 CLASSIC",
+    "menu": "Носки",
+    "density": "всесезонные",
     "size": "39-41",
     "color": "Blu",
     "price": 133,
@@ -77575,6 +77765,16 @@
     "menu": "Носки",
     "density": "всесезонные",
     "size": "42-44",
+    "color": "Nero",
+    "price": 120,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "OMSA",
+    "name": "art. 309 COMFORT",
+    "menu": "Носки",
+    "density": "всесезонные",
+    "size": "45-47",
     "color": "Nero",
     "price": 120,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -79765,6 +79965,26 @@
     "menu": "Бельё Женское",
     "density": "",
     "size": "2(S)",
+    "color": "Nero",
+    "price": 478.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 21001 canotta",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "4(L)",
+    "color": "Nero",
+    "price": 478.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 21001 canotta",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "2(S)",
     "color": "Bianco",
     "price": 478.93,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -79794,6 +80014,16 @@
     "name": "BD ACACIA 21001 canotta",
     "menu": "Бельё Женское",
     "density": "",
+    "size": "4(L)",
+    "color": "Beige",
+    "price": 478.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 21001 canotta",
+    "menu": "Бельё Женское",
+    "density": "",
     "size": "3(M)",
     "color": "Beige",
     "price": 478.93,
@@ -79807,6 +80037,36 @@
     "size": "2(S)",
     "color": "Beige",
     "price": 478.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 22001 canotta",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "2(S)",
+    "color": "Nero",
+    "price": 585.6,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 22001 canotta",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "2(S)",
+    "color": "Bianco",
+    "price": 585.6,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 22001 canotta",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "5(XL)",
+    "color": "Bianco",
+    "price": 585.6,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -79904,6 +80164,16 @@
     "name": "BD ACACIA 32296 tanga",
     "menu": "Бельё Женское",
     "density": "",
+    "size": "3(M)",
+    "color": "Nero",
+    "price": 286.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 32296 tanga",
+    "menu": "Бельё Женское",
+    "density": "",
     "size": "1(XS)",
     "color": "Bianco",
     "price": 286.93,
@@ -79915,16 +80185,6 @@
     "menu": "Бельё Женское",
     "density": "",
     "size": "4(L)",
-    "color": "Nero",
-    "price": 286.93,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "INNAMORE underwear for women",
-    "name": "BD ACACIA 32296 tanga",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "2(S)",
     "color": "Nero",
     "price": 286.93,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -79954,6 +80214,16 @@
     "name": "BD ACACIA 32296 tanga",
     "menu": "Бельё Женское",
     "density": "",
+    "size": "1(XS)",
+    "color": "Beige",
+    "price": 286.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 32296 tanga",
+    "menu": "Бельё Женское",
+    "density": "",
     "size": "4(L)",
     "color": "Beige",
     "price": 286.93,
@@ -80056,6 +80326,16 @@
     "density": "",
     "size": "4(L)",
     "color": "Nero",
+    "price": 286.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 33057 slip",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "2(S)",
+    "color": "Beige",
     "price": 286.93,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -80165,6 +80445,16 @@
     "menu": "Бельё Женское",
     "density": "",
     "size": "4(L)",
+    "color": "Nero",
+    "price": 350.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 35334 shorts",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "5(XL)",
     "color": "Nero",
     "price": 350.93,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -80207,6 +80497,16 @@
     "size": "5(XL)",
     "color": "Bianco",
     "price": 350.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 36033 slip midi",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "4(L)",
+    "color": "Nero",
+    "price": 319.89,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -80294,6 +80594,26 @@
     "name": "BD ACACIA 37339 brasilian slip",
     "menu": "Бельё Женское",
     "density": "",
+    "size": "4(L)",
+    "color": "Nero",
+    "price": 286.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 37339 brasilian slip",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "1(XS)",
+    "color": "Nero",
+    "price": 286.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 37339 brasilian slip",
+    "menu": "Бельё Женское",
+    "density": "",
     "size": "3(M)",
     "color": "Nero",
     "price": 286.93,
@@ -80304,7 +80624,27 @@
     "name": "BD ACACIA 37339 brasilian slip",
     "menu": "Бельё Женское",
     "density": "",
+    "size": "5(XL)",
+    "color": "Beige",
+    "price": 286.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 37339 brasilian slip",
+    "menu": "Бельё Женское",
+    "density": "",
     "size": "4(L)",
+    "color": "Beige",
+    "price": 286.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD ACACIA 37339 brasilian slip",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "3(M)",
     "color": "Beige",
     "price": 286.93,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -80794,7 +81134,27 @@
     "name": "BD CLUSIA 37352 brasilian slip",
     "menu": "Бельё Женское",
     "density": "",
+    "size": "2(S)",
+    "color": "Nero",
+    "price": 350.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD CLUSIA 37352 brasilian slip",
+    "menu": "Бельё Женское",
+    "density": "",
     "size": "1(XS)",
+    "color": "Nero",
+    "price": 350.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD CLUSIA 37352 brasilian slip",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "5(XL)",
     "color": "Nero",
     "price": 350.93,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -81944,28 +82304,8 @@
     "name": "BD PALMA 35294 shorts",
     "menu": "Бельё Женское",
     "density": "",
-    "size": "3(M)",
-    "color": "Nero",
-    "price": 350.93,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "INNAMORE underwear for women",
-    "name": "BD PALMA 35294 shorts",
-    "menu": "Бельё Женское",
-    "density": "",
     "size": "4(L)",
     "color": "Bianco",
-    "price": 350.93,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "INNAMORE underwear for women",
-    "name": "BD PALMA 35294 shorts",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "5(XL)",
-    "color": "Nero",
     "price": 350.93,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -82465,6 +82805,16 @@
     "menu": "Бельё Женское",
     "density": "",
     "size": "2(S)",
+    "color": "Nero",
+    "price": 350.93,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "BD TE 35309 shorts",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "2(S)",
     "color": "Bianco",
     "price": 350.93,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -82787,6 +83137,16 @@
     "size": "5(XL)",
     "color": "Avorio",
     "price": 585.6,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "ICD BASIC LACE 36085 culotte",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "3(M)",
+    "color": "Nero",
+    "price": 692.26,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -82826,6 +83186,16 @@
     "density": "",
     "size": "4(L)",
     "color": "Bianco",
+    "price": 692.26,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "ICD BASIC LACE 36140 culotte",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "4(L)",
+    "color": "Nero",
     "price": 692.26,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -84256,6 +84626,16 @@
     "density": "",
     "size": "M/L",
     "color": "Nero",
+    "price": 585.6,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for women",
+    "name": "ICD SEAMLESS 36191 culotte",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "L/XL",
+    "color": "Bianco",
     "price": 585.6,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -85104,6 +85484,16 @@
     "name": "IBU 35002 boxer",
     "menu": "Бельё Мужское",
     "density": "",
+    "size": "6(XL)",
+    "color": "Grigio Melange",
+    "price": 564.26,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "INNAMORE underwear for men",
+    "name": "IBU 35002 boxer",
+    "menu": "Бельё Мужское",
+    "density": "",
     "size": "3(S)",
     "color": "Grigio Melange",
     "price": 564.26,
@@ -85296,16 +85686,6 @@
     "density": "",
     "size": "4(M)",
     "color": "Grigio Melange",
-    "price": 564.26,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "INNAMORE underwear for men",
-    "name": "IBU 35123 boxer",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "3(S)",
-    "color": "Grafite",
     "price": 564.26,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -88761,6 +89141,26 @@
   },
   {
     "brand": "MINIMI intimo",
+    "name": "art. BO 211 string",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "L(48)",
+    "color": "Avorio",
+    "price": 136,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI intimo",
+    "name": "art. BO 211 string",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "XL(50)",
+    "color": "Avorio",
+    "price": 136,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI intimo",
     "name": "art. BO 212 string",
     "menu": "Бельё Женское",
     "density": "",
@@ -88905,16 +89305,6 @@
     "menu": "Бельё Женское",
     "density": "",
     "size": "L(48)",
-    "color": "Nudo",
-    "price": 301.47,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI intimo",
-    "name": "art. BO 213 string",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "M(46)",
     "color": "Nudo",
     "price": 301.47,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -89306,16 +89696,6 @@
     "density": "",
     "size": "3XL(54)",
     "color": "Celeste",
-    "price": 301.47,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI intimo",
-    "name": "art. BO 222 slip extra size",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "3XL(54)",
-    "color": "Blu Notte",
     "price": 301.47,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -89761,31 +90141,11 @@
   },
   {
     "brand": "MINIMI intimo",
-    "name": "art. BO 243 slip maxi",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "M(46)",
-    "color": "Bianco",
-    "price": 414.8,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI intimo",
     "name": "art. BO 261 brasiliana",
     "menu": "Бельё Женское",
     "density": "",
     "size": "L(48)",
     "color": "Rosso",
-    "price": 377.4,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI intimo",
-    "name": "art. BO 261 brasiliana",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "M(46)",
-    "color": "Nudo",
     "price": 377.4,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -89956,16 +90316,6 @@
     "density": "",
     "size": "2XL(52)",
     "color": "Bianco",
-    "price": 377.4,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI intimo",
-    "name": "art. BO 261 brasiliana",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "2XL(52)",
-    "color": "Rosso",
     "price": 377.4,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -91627,16 +91977,6 @@
     "size": "2XL(52)",
     "color": "Avorio",
     "price": 377.4,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI intimo",
-    "name": "art. Mi 2212-26 PRINT slip, set of 3 pieces",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "S(44)",
-    "color": "Multicolor",
-    "price": 717.4,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -92305,16 +92645,6 @@
     "menu": "Бельё Женское",
     "density": "",
     "size": "M(46)",
-    "color": "Nero",
-    "price": 680,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI intimo",
-    "name": "art. BMi_F1321 tank top",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "S(44)",
     "color": "Nero",
     "price": 680,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -93511,6 +93841,36 @@
   },
   {
     "brand": "MINIMI intimo",
+    "name": "art. MA121 top bra",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "L/XL",
+    "color": "Blu",
+    "price": 414.8,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI intimo",
+    "name": "art. MA121 top bra",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "S/M",
+    "color": "Blu",
+    "price": 414.8,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI intimo",
+    "name": "art. MA121 top bra",
+    "menu": "Бельё Женское",
+    "density": "",
+    "size": "M/L",
+    "color": "Blu",
+    "price": 414.8,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "MINIMI intimo",
     "name": "art. MA131 top bra",
     "menu": "Бельё Женское",
     "density": "",
@@ -94444,16 +94804,6 @@
     "name": "art. MA221 slip",
     "menu": "Бельё Женское",
     "density": "",
-    "size": "M/L",
-    "color": "Rosa Antico",
-    "price": 377.4,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI intimo",
-    "name": "art. MA221 slip",
-    "menu": "Бельё Женское",
-    "density": "",
     "size": "XL/2XL",
     "color": "Rosa Antico",
     "price": 377.4,
@@ -95354,16 +95704,6 @@
     "name": "art. Mi 2251 MS slip silhouette",
     "menu": "Бельё Женское",
     "density": "",
-    "size": "S/M",
-    "color": "Nero",
-    "price": 680,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI intimo",
-    "name": "art. Mi 2251 MS slip silhouette",
-    "menu": "Бельё Женское",
-    "density": "",
     "size": "M/L",
     "color": "Nero",
     "price": 680,
@@ -95416,16 +95756,6 @@
     "density": "",
     "size": "XL/2XL",
     "color": "Nero",
-    "price": 680,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "MINIMI intimo",
-    "name": "art. Mi 2251 MS slip silhouette",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "XL/2XL",
-    "color": "Beige",
     "price": 680,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -97624,16 +97954,6 @@
     "name": "art. OmD 2231 COTTON slip maxi",
     "menu": "Бельё Женское",
     "density": "",
-    "size": "2XL(52)",
-    "color": "Nero",
-    "price": 754.8,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for women",
-    "name": "art. OmD 2231 COTTON slip maxi",
-    "menu": "Бельё Женское",
-    "density": "",
     "size": "M(46)",
     "color": "Bianco",
     "price": 754.8,
@@ -99824,16 +100144,6 @@
     "name": "art. OmD 2611 INVISIBLE brasiliana",
     "menu": "Бельё Женское",
     "density": "",
-    "size": "M(46)",
-    "color": "Cabernet",
-    "price": 490.73,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for women",
-    "name": "art. OmD 2611 INVISIBLE brasiliana",
-    "menu": "Бельё Женское",
-    "density": "",
     "size": "L(48)",
     "color": "Cabernet",
     "price": 490.73,
@@ -100037,16 +100347,6 @@
     "size": "XL(50)",
     "color": "Espresso",
     "price": 453.33,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for women",
-    "name": "art. OmD 2214 INVISIBLE slip",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "S(44)",
-    "color": "Nero",
-    "price": 528.13,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -102444,16 +102744,6 @@
     "name": "art. OmB 1223 SLIP",
     "menu": "Бельё Мужское",
     "density": "",
-    "size": "5-L",
-    "color": "Grigio Melange",
-    "price": 453.33,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OmB 1223 SLIP",
-    "menu": "Бельё Мужское",
-    "density": "",
     "size": "9-4XL",
     "color": "Blu Scuro",
     "price": 453.33,
@@ -102496,16 +102786,6 @@
     "density": "",
     "size": "6-XL",
     "color": "Blu Scuro",
-    "price": 453.33,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OmB 1223 SLIP",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "9-4XL",
-    "color": "Grigio Melange",
     "price": 453.33,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -102825,16 +103105,6 @@
     "menu": "Бельё Мужское",
     "density": "",
     "size": "4-M",
-    "color": "Grigio Melange",
-    "price": 453.33,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OmB 1224 SLIP",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "5-L",
     "color": "Grigio Melange",
     "price": 453.33,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -103014,16 +103284,6 @@
     "name": "art. OmB 1233 BOXER",
     "menu": "Бельё Мужское",
     "density": "",
-    "size": "5-L",
-    "color": "Nero",
-    "price": 566.67,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OmB 1233 BOXER",
-    "menu": "Бельё Мужское",
-    "density": "",
     "size": "6-XL",
     "color": "Nero",
     "price": 566.67,
@@ -103146,16 +103406,6 @@
     "density": "",
     "size": "9-4XL",
     "color": "Grigio Melange",
-    "price": 566.67,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OmB 1233 BOXER",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "7-2XL",
-    "color": "Bordo",
     "price": 566.67,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -103326,6 +103576,16 @@
     "density": "",
     "size": "4-M",
     "color": "Militari",
+    "price": 528.13,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "OMSA underwear for men",
+    "name": "art. OmB 1234 BOXER",
+    "menu": "Бельё Мужское",
+    "density": "",
+    "size": "6-XL",
+    "color": "Bianco",
     "price": 528.13,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -103515,16 +103775,6 @@
     "menu": "Бельё Мужское",
     "density": "",
     "size": "3-S",
-    "color": "Bordo",
-    "price": 528.13,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OmB 1234 BOXER",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "7-2XL",
     "color": "Bordo",
     "price": 528.13,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -105784,6 +106034,16 @@
     "name": "art. OmU 2121 SLIP",
     "menu": "Бельё Мужское",
     "density": "",
+    "size": "5-L",
+    "color": "Bianco",
+    "price": 604.07,
+    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
+  },
+  {
+    "brand": "OMSA underwear for men",
+    "name": "art. OmU 2121 SLIP",
+    "menu": "Бельё Мужское",
+    "density": "",
     "size": "8-3XL",
     "color": "Bianco",
     "price": 604.07,
@@ -106947,16 +107207,6 @@
     "size": "8-3XL",
     "color": "Grafite",
     "price": 906.67,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OMU 1611T PV thermo longsleeve",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "M(46)",
-    "color": "Nero",
-    "price": 1434.8,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
   {
@@ -107031,26 +107281,6 @@
   },
   {
     "brand": "OMSA underwear for men",
-    "name": "art. OMU 3027T SF thermo pants",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "2XL(52)",
-    "color": "Grigio Scuro",
-    "price": 1057.4,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OMU 3027T SF thermo pants",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "4XL(56)",
-    "color": "Grigio Scuro",
-    "price": 1057.4,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
     "name": "art. OMU 1613T thermo longsleeve",
     "menu": "Бельё Мужское",
     "density": "",
@@ -107086,46 +107316,6 @@
     "density": "",
     "size": "4XL(56)",
     "color": "Grigio",
-    "price": 1284.07,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OMU 3023T thermo pants",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "3XL(54)",
-    "color": "Grigio",
-    "price": 1284.07,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OMU 3023T thermo pants",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "2XL(52)",
-    "color": "Grigio",
-    "price": 1284.07,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OMU 3023T thermo pants",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "3XL(54)",
-    "color": "Grigio Scuro",
-    "price": 1284.07,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "OMSA underwear for men",
-    "name": "art. OMU 3023T thermo pants",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "4XL(56)",
-    "color": "Grigio Scuro",
     "price": 1284.07,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -112826,16 +113016,6 @@
     "density": "",
     "size": "3(S)",
     "color": "Bianco",
-    "price": 574.6,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "JADEA",
-    "name": "art. 518 SLIP",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "4(M)",
-    "color": "Nero",
     "price": 574.6,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -118636,16 +118816,6 @@
     "density": "",
     "size": "3(S)",
     "color": "Bianco",
-    "price": 811.47,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "JADEA",
-    "name": "art. 8023 SLIP MIDI",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "6(XL)",
-    "color": "Nero",
     "price": 811.47,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -131384,16 +131554,6 @@
     "name": "SLIP MIDI",
     "menu": "Бельё Женское",
     "density": "",
-    "size": "XXL",
-    "color": "Fesso",
-    "price": 479.4,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "INTIMIDEA",
-    "name": "SLIP MIDI",
-    "menu": "Бельё Женское",
-    "density": "",
     "size": "M/L",
     "color": "Fesso",
     "price": 479.4,
@@ -134994,16 +135154,6 @@
     "name": "BARCELLONA t-shirt scollo V manica 3-4",
     "menu": "Бельё Женское",
     "density": "",
-    "size": "M/L",
-    "color": "Nero",
-    "price": 1186.6,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "INTIMIDEA",
-    "name": "BARCELLONA t-shirt scollo V manica 3-4",
-    "menu": "Бельё Женское",
-    "density": "",
     "size": "L/XL",
     "color": "Nero",
     "price": 1186.6,
@@ -137086,16 +137236,6 @@
     "density": "",
     "size": "L/XL",
     "color": "Carbone",
-    "price": 1251.2,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "INTIMIDEA",
-    "name": "NEVADA dolcevita manica lunga",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "M/L",
-    "color": "Boysenberry",
     "price": 1251.2,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
@@ -153804,16 +153944,6 @@
     "name": "EUGENIO SHORT",
     "menu": "Бельё Мужское",
     "density": "",
-    "size": "M(48)",
-    "color": "Blu",
-    "price": 585.93,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "X FILE",
-    "name": "EUGENIO SHORT",
-    "menu": "Бельё Мужское",
-    "density": "",
     "size": "L(50)",
     "color": "Nero",
     "price": 585.93,
@@ -157595,16 +157725,6 @@
     "menu": "Бельё Мужское",
     "density": "",
     "size": "6-XL",
-    "color": "Nero",
-    "price": 1328.27,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "ENRICO COVERI",
-    "name": "art. ET 1004 t-shirt",
-    "menu": "Бельё Мужское",
-    "density": "",
-    "size": "6-XL",
     "color": "Grigio Melange",
     "price": 1328.27,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
@@ -160836,16 +160956,6 @@
     "density": "",
     "size": "3-M",
     "color": "Rosa",
-    "price": 2400.4,
-    "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
-  },
-  {
-    "brand": "ENRICO COVERI",
-    "name": "art. EP 5176 HOMEWEAR",
-    "menu": "Бельё Женское",
-    "density": "",
-    "size": "2-S",
-    "color": "Grigio Melange",
     "price": 2400.4,
     "picture": "https://via.placeholder.com/300x400?text=Нет+фото"
   },
